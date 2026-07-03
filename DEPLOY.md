@@ -129,7 +129,21 @@ manifest-app/           ← GitHub repo root
 - [x] Standalone output configured
 - [x] vercel.json created with security headers
 - [x] GitHub repo created: https://github.com/piniSolomon/manifest-app
-- [ ] Push code to GitHub
-- [ ] Run `npx vercel` from `app/` directory
+- [x] Code pushed to GitHub
+- [ ] Deploy via Vercel (see "Easiest Path" below)
 - [ ] Verify live URL works
 - [ ] (Optional) Add custom domain
+
+---
+
+## Easiest Path to Go Live (2 minutes)
+
+1. Go to **https://vercel.com/new**
+2. Click "Import Git Repository"
+3. Select `piniSolomon/manifest-app`
+4. Set **Root Directory** to `app`
+5. Click **Deploy**
+
+That's it. Vercel will auto-detect Next.js and build it. You'll get a URL like `manifest-app-xxx.vercel.app`.
+
+After that, every `git push` to `main` will auto-deploy.
